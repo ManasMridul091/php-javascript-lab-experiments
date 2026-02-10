@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.text {
+    color: black;
+}
+
+#myImage {
+    width: 150px;
+}
+
+button {
+    margin: 5px;
+    padding: 8px;
+}
+
+#output {
+    margin-top: 15px;
+    color: green;
+}
